@@ -458,3 +458,9 @@ button {
         gap: 10px;
     }
 }
+.img-angkor { background-image: url(https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/1280px-Angkor_Wat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail); }
+.img-palace { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDziPoISUEytGLSTDelKr5EWm8-XP50NA5bqVpromsSC61d-i1MW_F4to&s=10); }
+.img-rong   { background-image: url(https://d122axpxm39woi.cloudfront.net/images/destinations/origin/684161671e05d.jpg); }
+.img-kampot { background-image: url(https://i0.wp.com/www.freetworoam.com/wp-content/uploads/2019/01/PC250464.jpg?ssl=1); }
+.img-bokor  { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8SPJfS3VCsR7KxjceZr1x2yWuR-XOmZIKRtTNs7l3DaljqcPIcMVypJQ_&s=10); }
+.img-bousra { background-image: url(https://www.jayakiri.com/uploads/images/GalleryThumbs/862-9.jpg); }
